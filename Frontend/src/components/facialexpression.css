@@ -1,0 +1,16 @@
+.mood-element {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: flex-start;
+  padding: 4rem;
+}
+
+.user-video-feed {
+  width: 30rem;
+  border-radius: 1rem; /* rounded-4xl */
+  aspect-ratio: 16/9; /* aspect-16/9 */
+  -o-object-fit: cover;
+     object-fit: cover;
+}/*# sourceMappingURL=facialexpression.css.map */
